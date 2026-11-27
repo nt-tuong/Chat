@@ -1,0 +1,88 @@
+{
+  "folders": [
+    {
+      "path": ".",
+    },
+  ],
+  "extensions": {
+    "recommendations": [
+      "formulahendry.auto-close-tag", // Auto Close Tag
+      "formulahendry.auto-complete-tag", // Auto Complete Tag
+      "christian-kohler.path-intellisense", // Path Intellisense
+      "pranaygp.vscode-css-peek", // CSS Peek
+      "dbaeumer.vscode-eslint", // ESLint
+      "ritwickdey.liveserver", // Live Server
+      "esbenp.prettier-vscode", // Prettier - Code formatter
+      // "ms-vscode.vscode-typescript-tslint-plugin", // TSLint
+
+      "ashinzekene.nestjs", // Vscode NestJs Snippets
+      "abhijoybasak.nestjs-files", // NestJS Files
+    ],
+  },
+  // Configuration for all workspaces
+  "settings": {
+    "files.eol": "\n",
+    // eslint settings
+    "eslint.useFlatConfig": true,
+    "eslint.workingDirectories": [
+      {
+        "directory": "extension-app",
+        "changeProcessCWD": true,
+      },
+    ],
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit",
+    },
+    "eslint.enable": true,
+    "eslint.run": "onType",
+
+    //----------------------------------------------------------------------
+    // --- Formatting & editor ---
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.autoSave": "onFocusChange", // Auto save on focus change
+
+    // General indent settings
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.tabSize": 2,
+
+    // Formatter for all projects
+    "[javascript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+    "[typescript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+    "[javascriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+    "[typescriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+
+    // TypeScript rules
+    "typescript.format.insertSpaceBeforeFunctionParenthesis": true,
+    "typescript.format.semicolons": "insert",
+
+    //----------------------------------------------------------------------
+    // Extension-App specific settings
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "eslint.validate": [
+      "javascript",
+      "javascriptreact",
+      "typescript",
+      "typescriptreact",
+    ],
+
+    //----------------------------------------------------------------------
+    // App name
+    "cSpell.words": [
+      "site-pilot",
+      "eslint",
+      "prettier",
+      "sitepilot",
+      "gunouta",
+    ],
+  },
+}

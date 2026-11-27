@@ -1,0 +1,25 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build:sidePanel": {
+      "outputs": ["extension/sidePanel/**", "extension/public/**"],
+      "cache": true
+    },
+    "build:content": {
+      "outputs": ["extension/content.js"],
+      "cache": true
+    },
+    "build:main-script": {
+      "outputs": ["extension/main-script.js"],
+      "cache": true
+    },
+    "build:service-worker": {
+      "outputs": ["extension/service-worker.js"],
+      "cache": true
+    },
+    "build:snippet": {
+      "outputs": ["extension/snippet.js"],
+      "cache": true
+    }
+  }
+}

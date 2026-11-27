@@ -1,0 +1,87 @@
+.stripedSquare {
+  width: 32px;
+  height: 32px;
+  background: repeating-linear-gradient(
+    45deg,
+    #000 0px,
+    #000 2px,
+    #fff 2px,
+    #fff 6px
+  );
+  border-radius: 6px;
+  background-position: 0 0, 4px 4px;
+  flex-shrink: 0;
+}
+
+.transparencySliderContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.controlWrapper {
+  display: flex;
+  gap: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 8px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sliderContainer {
+  flex: 1;
+  position: relative;
+}
+
+.roundedSquare {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background-color: #555;
+}
+
+.transparencySlider {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #d0d0d0;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.transparencySlider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #666666;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(102, 102, 102, 0.4);
+  transition: all 0.2s ease;
+}
+
+.transparencySlider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 12px rgba(102, 102, 102, 0.6);
+}
+
+.transparencySlider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #666666;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 8px rgba(102, 102, 102, 0.4);
+  transition: all 0.2s ease;
+}
+
+.transparencySlider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 12px rgba(102, 102, 102, 0.6);
+}

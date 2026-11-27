@@ -1,0 +1,64 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "module": "esnext",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowJs": true,
+    "moduleResolution": "node",
+
+    "allowSyntheticDefaultImports": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "downlevelIteration": true,
+
+    // Configure alias to make importing cleaner
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["src/*"],
+      "@/main/*": ["src/app/main/*"],
+      "@/sidePanel/*": ["src/app/sidePanel/*"],
+      "@/background/*": ["src/app/background_clone/*"],
+      "@/popup/*": ["src/app/popup/*"],
+      "@/components/*": ["src/components/*"],
+      "@/styles/*": ["src/styles/*"],
+      "@/services/*": ["src/services/*"],
+      "@/models/*": ["src/models/*"],
+      "@/extension/*": ["src/extension/*"],
+      "@/axios/*": ["src/axios/*"],
+      "@/utils/*": ["src/utils/*"],
+      "@/hooks/*": ["src/hooks/*"],
+      "@/context/*": ["src/context/*"],
+      "@/pages/*": ["src/pages/*"],
+      "@/assets/*": ["src/assets/*"],
+      "@/config/*": ["src/config/*"],
+      "@/constants/*": ["src/constants/*"],
+      "@/store/*": ["src/store/*"],
+      "@/routes/*": ["src/routes/*"],
+      "@/layouts/*": ["src/layouts/*"]
+    },
+
+    "plugins": [
+      {
+        "name": "typescript-plugin-css-modules",
+        "options": {
+          "customMatcher": "\\.module\\.(css|scss|sass)$"
+        }
+      }
+    ],
+    "types": ["chrome", "node", "jest", "@testing-library/jest-dom"]
+  },
+
+  // Only compile files in the src folder
+  "include": ["src/**/*", "src/global.d.ts"],
+  "exclude": [
+    "node_modules", // Do not compile third-party libraries
+    "**/*.spec.ts" // Exclude test files (unit tests)
+  ]
+}

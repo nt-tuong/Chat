@@ -1,0 +1,120 @@
+.noteTitle {
+  height: 19px;
+  align-items: center;
+}
+
+.noteTitleLabel {
+  font-family: 'Noto Sans JP';
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 160%; /* 19.2px */
+  letter-spacing: 0.6px;
+  margin-bottom: 0 !important;
+}
+
+.textRequired {
+  color: #ff5454;
+  font-family: 'Noto Sans JP';
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 16px */
+  letter-spacing: 0.5px;
+  margin-bottom: 0 !important;
+}
+
+.textCount {
+  text-align: right;
+  font-family: 'Roboto';
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 16px */
+  letter-spacing: 0.5px;
+  margin-bottom: 0 !important;
+}
+
+.noteTitleInput {
+  color: #94959c;
+  font-family: 'Noto Sans JP';
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 19.2px */
+  letter-spacing: 0.6px;
+  background: #383a45;
+  border: none;
+}
+
+.noteTitleInput::placeholder {
+  color: #94959c;
+  opacity: 1;
+}
+
+.noteTitleInput:focus-within {
+  background: #ffffff;
+}
+
+.closeButton {
+  display: flex;
+  width: 25px;
+  height: 25px;
+  padding: 4px;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+}
+
+.closeButton svg {
+  fill: #ffffff;
+}
+
+.closeButton:hover,
+.closeButton:focus,
+.closeButton:active {
+  background: none;
+}
+
+.noteTitleLabelContainer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.noteTitleContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+
+/* Styling for input feedback */
+.inputFeedback {
+  display: block !important;
+  max-width: 500px;
+  margin-bottom: 3px;
+  color: #ff5454 !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  margin-top: 0 !important;
+  font-family: 'Noto Sans JP';
+  font-size: 10px !important;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 160%; /* 16px */
+  letter-spacing: 0.5px;
+}
+
+.rowContainer {
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+}
+
+.rowContainer > * {
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}

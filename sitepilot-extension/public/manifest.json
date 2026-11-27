@@ -1,0 +1,67 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "short_name": "React App",
+  "name": "Site Pilot",
+  "description": "Site Pilot Extension",
+  "icons": {
+    "16": "assets/icons/favicon.ico",
+    "192": "assets/images/logo192.png",
+    "512": "assets/images/logo512.png"
+  },
+  "action": {
+    "default_title": "Open tracker"
+  },
+  "options_ui": {
+    "page": "options/index.html",
+    "open_in_tab": true
+  },
+  "side_panel": {
+    "default_path": "sidePanel/index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["main.bundle.js"]
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.bundle.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/web_service.bundle.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "background": {
+    "service_worker": "background/service_worker.bundle.js"
+  },
+  "externally_connectable": {
+    "matches": ["<all_urls>"]
+  },
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "desktopCapture",
+    "storage",
+    "webNavigation",
+    "scripting",
+    "sidePanel",
+    "contextMenus"
+  ],
+  "host_permissions": ["<all_urls>", "http://*/*", "https://*/*"],
+  "web_accessible_resources": [
+    {
+      "matches": ["<all_urls>"],
+      "resources": [
+        "asset/images/*.png",
+        "asset/icons/*.svg",
+        "asset/icons/*.ico"
+      ]
+    }
+  ]
+}

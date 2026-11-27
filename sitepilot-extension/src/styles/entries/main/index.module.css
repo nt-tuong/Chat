@@ -1,0 +1,30 @@
+.gunoutaMainApp {
+  position: fixed;
+  top: 0 !important;
+  right: 0 !important;
+  z-index: 2147483647 !important;
+  pointer-events: all;
+  color: var(--gunouta-dc-font-color);
+  font-size: var(--gunouta-dc-font-size);
+  font-family: var(--gunouta-dc-font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.gunoutaOverlayContainer {
+  top: -1px !important;
+  left: -1px !important;
+  position: fixed !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 10;
+  pointer-events: none !important;
+  transition: all 0.3s ease-out, height 0ms 0.3s, opacity 0.3s 0ms;
+}
+
+.gunoutaOverlayHover {
+  fill: rgb(0, 0, 0, 0.3);
+  pointer-events: none !important;
+  cursor: default !important;
+}
